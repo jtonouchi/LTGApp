@@ -52,4 +52,4 @@ This policy may be updated occasionally. Any changes will be reflected in the ve
 
 ## 8. Contact
 
-If you have questions or concerns about the Terms or this Privacy Policy, please contact the developer at jontonouchi.ltg@gmail.com.
+If you have questions or concerns about the Terms or this Privacy Policy, please contact the developer at support@jtsimulation.com.
